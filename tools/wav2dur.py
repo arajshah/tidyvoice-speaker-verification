@@ -5,7 +5,9 @@
 
 Reads lines of "wav_id wav_path", loads each file with torchaudio, and
 writes "wav_id duration_seconds" lines to the output scp. Prints the
-utterance count and total duration when done.
+utterance count and total duration when done. Durations are written in
+seconds with the same wav ids as the input scp, so the output can feed
+utt2dur directly.
 """
 
 import sys
