@@ -18,6 +18,8 @@
 Reads a feat scp (utt id to feature path) and an utt2spk file, then writes
 one JSON object per utterance with its key, speaker, and feature path. The
 output is one JSON object per line, so it can be read back incrementally.
+Utterances missing from the feat scp fail the assert, so the output only
+contains fully resolved entries.
 """
 
 import argparse
