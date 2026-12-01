@@ -15,6 +15,7 @@
 # limitations under the License.
 
 
+# Inverts a spk2utt mapping: reads "speaker utt1 utt2 ..." lines and prints "utt speaker" pairs.
 while(<>){
     @A = split(" ", $_);
     @A > 1 || die "Invalid line in spk2utt file: $_";
