@@ -11,6 +11,7 @@
 # This script creates a subset of that data, consisting of some specified
 # number of utterances.  (The selected utterances are distributed evenly
 # throughout the file, by the program ./subset_scp.pl).
+# The six selection options cannot be combined.
 
 # There are six options, none compatible with any other.
 
