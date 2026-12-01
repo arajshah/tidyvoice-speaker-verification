@@ -7,6 +7,7 @@
 # text, and utt2spk are present in any of them.
 # It puts the original contents of data-dir into
 # data-dir/.backup
+# Exits with a usage message unless exactly one data directory is given.
 
 cmd="$@"
 
