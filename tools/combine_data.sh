@@ -4,6 +4,7 @@
 
 # This script combines the data from multiple source directories into
 # a single destination directory.
+# The merged directory is checked with fix_data_dir.sh unless --skip-fix is given.
 
 # See http://kaldi-asr.org/doc/data_prep.html#data_prep_data for information
 # about what these directories contain.
