@@ -6,6 +6,7 @@
 # Copies wav.scp as well as utt2spk spk2utt if they are available. The script
 # can also take a list of speakers or utterances to keep. If provided, only
 # utterances/speakers in the list are kept.
+# Refuses to run when the source and destination directories are the same.
 
 src_dir=$1
 dest_dir=$2
