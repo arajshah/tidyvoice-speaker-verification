@@ -14,6 +14,11 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+"""Average the weights of several training checkpoints into one model file.
+
+Takes the most recent checkpoints from a training directory, averages
+their parameters, and saves the result as a single averaged model.
+"""
 import argparse
 import glob
 import re
