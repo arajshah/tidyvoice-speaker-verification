@@ -12,6 +12,11 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+"""Score speaker verification trials with a trained PLDA model.
+
+Loads a two-covariance PLDA model, scores enrollment against test
+embeddings over a trial list, and writes the resulting scores to file.
+"""
 import argparse
 
 from wespeaker.utils.plda.two_cov_plda import TwoCovPLDA
