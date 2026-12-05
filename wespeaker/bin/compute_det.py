@@ -13,6 +13,11 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+"""Plot a DET curve from a speaker verification scores file.
+
+Reads trial scores and target labels, computes miss and false alarm
+rates, and saves the detection error tradeoff curve as a PNG image.
+"""
 import fire
 import numpy as np
 
