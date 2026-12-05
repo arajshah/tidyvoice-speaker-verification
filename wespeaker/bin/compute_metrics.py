@@ -13,6 +13,11 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+"""Report EER and minimum detection cost from a scores file.
+
+Reads trial scores and target labels, then prints the equal error rate
+and the minimum detection cost function for the given operating point.
+"""
 import os
 
 import fire
