@@ -12,6 +12,11 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+"""Train a two-covariance PLDA model from speaker embeddings.
+
+Estimates the PLDA parameters from a training embedding file and an
+utterance-to-speaker map, then saves the trained model for scoring.
+"""
 import argparse
 import os
 
