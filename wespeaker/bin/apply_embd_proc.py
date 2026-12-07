@@ -12,6 +12,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+"""Apply a saved embedding processing chain to an scp of embeddings."""
+
 import argparse
 import kaldiio
 import numpy as np
