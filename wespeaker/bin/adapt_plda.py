@@ -17,6 +17,8 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+"""Adapt a PLDA model to unlabeled data with Kaldi-style unsupervised adaptation."""
+
 import argparse
 
 from wespeaker.utils.plda.two_cov_plda import TwoCovPLDA
